@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ca7b134793dddb5030cdfc67dd03d6a5" extends="task" label="Account Details" max_length="40" name="x_2349836_bankin_0_account_details" type="collection"/>
+</database>
