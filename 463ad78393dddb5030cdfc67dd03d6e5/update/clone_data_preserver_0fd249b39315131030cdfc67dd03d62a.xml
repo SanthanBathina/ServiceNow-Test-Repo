@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="clone_data_preserver">
+    <clone_data_preserver action="INSERT_OR_UPDATE">
+        <condition/>
+        <default>false</default>
+        <include_in_system_clone>true</include_in_system_clone>
+        <name>Admin Accounts</name>
+        <sys_class_name>clone_data_preserver</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 09:12:17</sys_created_on>
+        <sys_id>0fd249b39315131030cdfc67dd03d62a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Admin Accounts</sys_name>
+        <sys_package display_value="Banking System" source="x_2349836_bankin_0">463ad78393dddb5030cdfc67dd03d6e5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Banking System">463ad78393dddb5030cdfc67dd03d6e5</sys_scope>
+        <sys_update_name>clone_data_preserver_0fd249b39315131030cdfc67dd03d62a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 09:12:17</sys_updated_on>
+        <table>sys_user_has_role</table>
+        <theme>false</theme>
+    </clone_data_preserver>
+</record_update>
